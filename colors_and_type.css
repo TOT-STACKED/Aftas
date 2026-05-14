@@ -1,0 +1,270 @@
+/* =========================================================
+   STACKED — Colors & Type
+   Brand: Stacked (formerly Tech on Toast) · wearestacked.io
+   ========================================================= */
+
+/* ---------- Fonts ----------
+   Display:  "Chunko Bold" — brand display face.
+             Served locally from /fonts/Chunko_Bold.otf.
+   Body:     "Manrope" — geometric grotesk for UI + running text.
+   Mono:     "JetBrains Mono" — code, data, tags.
+*/
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+@font-face {
+  font-family: 'Chunko';
+  src: url('fonts/Chunko_Bold.otf') format('opentype');
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ======================= COLOR: BRAND CORE ======================= */
+
+  /* Primary — Stacked Orange. The brand's signal colour. */
+  --stacked-orange-500: #FF5014;  /* hero / primary actions / wordmark */
+  --stacked-orange-600: #E64E1A;  /* press state / dark-bg accents (strategy palette) */
+  --stacked-orange-700: #C34014;  /* logo shadow layer / hover-down */
+  --stacked-orange-400: #FF7A4A;  /* hover-up / highlights */
+  --stacked-orange-200: #FFD1BE;  /* tints / badges / chips */
+  --stacked-orange-50:  #FFF3EC;  /* surface wash */
+
+  /* Secondary — Stacked Purple. Creative / events / "Secret Sessions". */
+  --stacked-purple-500: #D47CFD;
+  --stacked-purple-700: #4B265A;
+  --stacked-purple-200: #EED0FE;
+  --stacked-purple-50:  #F8EEFF;
+
+  /* Tertiary — Stacked Green. Intelligence layer / health scores / "go". */
+  --stacked-green-500:  #3BD36F;
+  --stacked-green-700:  #167034;
+  --stacked-green-200:  #C7F3D5;
+  --stacked-green-50:   #ECFBF1;
+
+  /* Warning / amber — for "integration warning" states */
+  --stacked-amber-500:  #F5A524;
+  --stacked-amber-700:  #8B5A0F;
+  --stacked-amber-200:  #FBE3B0;
+
+  /* Error / red — failed integrations, alerts */
+  --stacked-red-500:    #E5484D;
+  --stacked-red-700:    #7A1E21;
+  --stacked-red-200:    #F5C6C8;
+
+  /* ======================= COLOR: NEUTRALS ======================= */
+
+  /* Dark theme (marketing site, dashboards) — from the strategy doc */
+  --ink-900:  #0F0F0F;  /* page background */
+  --ink-800:  #1C1B19;  /* surface */
+  --ink-700:  #2A2926;  /* card */
+  --ink-600:  #3A3834;  /* border / hairline */
+  --ink-500:  #5A564F;  /* muted text */
+  --ink-400:  #827D74;  /* low-emphasis text */
+  --ink-300:  #B7B0A3;  /* mid */
+  --ink-200:  #D9D2C4;  /* dim cream */
+  --ink-100:  #ECE6D7;  /* cream */
+  --ink-50:   #F5E6D3;  /* warm cream — body text on dark, brand warmth */
+  --ink-25:   #FAF3E5;  /* softest cream */
+
+  /* Light theme — marketplace, blog */
+  --paper-0:   #FFFFFF;
+  --paper-50:  #FAF8F3;  /* off-white, warm */
+  --paper-100: #F2EFE6;  /* paper */
+  --paper-200: #E6E1D2;  /* paper border */
+
+  /* ======================= SEMANTIC (Dark theme default) ======================= */
+  --bg:          var(--ink-900);
+  --surface:     var(--ink-800);
+  --surface-2:   var(--ink-700);
+  --border:      var(--ink-600);
+  --border-soft: rgba(245, 230, 211, 0.08);
+
+  --fg:          var(--ink-50);       /* warm cream body text */
+  --fg-muted:    var(--ink-300);
+  --fg-dim:      var(--ink-400);
+  --fg-inverse:  var(--ink-900);
+
+  --primary:     var(--stacked-orange-500);
+  --primary-hover: var(--stacked-orange-400);
+  --primary-press: var(--stacked-orange-700);
+  --on-primary:  #FFFFFF;
+
+  --accent-purple: var(--stacked-purple-500);
+  --accent-green:  var(--stacked-green-500);
+
+  --ring: rgba(255, 80, 20, 0.45); /* focus ring */
+
+  /* ======================= RADII ======================= */
+  --radius-xs:  4px;
+  --radius-sm:  8px;
+  --radius-md:  12px;
+  --radius-lg:  18px;
+  --radius-xl:  28px;
+  --radius-2xl: 40px;
+  --radius-pill: 999px;
+
+  /* ======================= SHADOWS (warm) ======================= */
+  --shadow-sm:  0 1px 2px rgba(0,0,0,0.25);
+  --shadow-md:  0 6px 20px rgba(0,0,0,0.35);
+  --shadow-lg:  0 18px 48px rgba(0,0,0,0.45);
+  --shadow-pop: 0 8px 0 0 var(--stacked-orange-700); /* chunky press shadow — signature */
+  --shadow-pop-dark: 0 8px 0 0 #000;
+
+  /* ======================= SPACING (4pt) ======================= */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ======================= TYPE: FAMILIES ======================= */
+  --font-display: 'Chunko', 'Titan One', 'Fredoka', system-ui, sans-serif;
+  --font-sans:    'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono:    'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* ======================= TYPE: SCALE ======================= */
+  /* Display — wordmark-style oversized headers.
+     Letter-spacing is intentionally negative; Chunko is already wide. */
+  --fs-display-xxl: clamp(72px, 10vw, 160px);
+  --fs-display-xl:  clamp(56px, 7vw,  112px);
+  --fs-display-lg:  clamp(44px, 5vw,   80px);
+  --fs-display-md:  clamp(32px, 4vw,   56px);
+
+  /* Heading — used in body content */
+  --fs-h1: 48px;
+  --fs-h2: 36px;
+  --fs-h3: 28px;
+  --fs-h4: 22px;
+  --fs-h5: 18px;
+
+  --fs-body-lg: 20px;
+  --fs-body:    16px;
+  --fs-body-sm: 14px;
+  --fs-caption: 12px;
+  --fs-micro:   11px;
+
+  --lh-tight:   1.05;
+  --lh-snug:    1.2;
+  --lh-normal:  1.45;
+  --lh-loose:   1.65;
+
+  --tracking-display: -0.02em;
+  --tracking-tight:   -0.01em;
+  --tracking-normal:   0;
+  --tracking-wide:     0.04em;
+  --tracking-caps:     0.12em;
+
+  /* ======================= MOTION ======================= */
+  --ease-out-stack: cubic-bezier(.2,.8,.2,1);   /* punchy UI out */
+  --ease-in-stack:  cubic-bezier(.4,0,.6,1);
+  --ease-bowl-bounce: cubic-bezier(.34,1.56,.64,1); /* tiny overshoot — brand feel */
+
+  --dur-fast:    120ms;
+  --dur-base:    200ms;
+  --dur-slow:    360ms;
+  --dur-bounce:  520ms;
+}
+
+/* ======================= LIGHT-THEME OVERRIDE ======================= */
+[data-theme="light"], .theme-light {
+  --bg:        var(--paper-50);
+  --surface:   var(--paper-0);
+  --surface-2: var(--paper-100);
+  --border:    var(--paper-200);
+  --border-soft: rgba(15,15,15,0.08);
+
+  --fg:        var(--ink-900);
+  --fg-muted:  var(--ink-500);
+  --fg-dim:    var(--ink-400);
+  --fg-inverse: var(--ink-50);
+
+  --shadow-md: 0 6px 20px rgba(40,30,10,0.08);
+  --shadow-lg: 0 18px 48px rgba(40,30,10,0.12);
+  --shadow-pop: 0 6px 0 0 var(--stacked-orange-700);
+}
+
+/* =========================================================
+   BASE ELEMENT STYLES (semantic defaults)
+   ========================================================= */
+html, body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-display);
+  margin: 0;
+  text-wrap: balance;
+}
+h1 { font-size: var(--fs-h1); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+h4 { font-size: var(--fs-h4); }
+h5 { font-size: var(--fs-h5); font-family: var(--font-sans); font-weight: 800; letter-spacing: var(--tracking-tight); }
+
+p  { margin: 0 0 1em 0; line-height: var(--lh-normal); text-wrap: pretty; }
+small { font-size: var(--fs-body-sm); color: var(--fg-muted); }
+
+code, pre, kbd { font-family: var(--font-mono); font-size: 0.92em; }
+kbd {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+  font-size: 11px;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--dur-fast) var(--ease-out-stack),
+              color      var(--dur-fast) var(--ease-out-stack);
+}
+a:hover  { border-bottom-color: currentColor; }
+a:active { color: var(--primary-press); }
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: var(--space-8) 0;
+}
+
+::selection {
+  background: var(--stacked-orange-500);
+  color: #FFFFFF;
+}
+
+/* Eyebrow label — used above headings, in badges */
+.eyebrow {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: var(--fs-caption);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+/* Display utility — apply to h1/h2 to get hero wordmark feeling */
+.display-xxl { font-family: var(--font-display); font-size: var(--fs-display-xxl); line-height: 0.9; letter-spacing: var(--tracking-display); }
+.display-xl  { font-family: var(--font-display); font-size: var(--fs-display-xl);  line-height: 0.9; letter-spacing: var(--tracking-display); }
+.display-lg  { font-family: var(--font-display); font-size: var(--fs-display-lg);  line-height: 0.95; letter-spacing: var(--tracking-display); }
+.display-md  { font-family: var(--font-display); font-size: var(--fs-display-md);  line-height: 1.0;  letter-spacing: var(--tracking-display); }
+
+.num        { font-feature-settings: 'tnum' on, 'lnum' on; font-variant-numeric: tabular-nums; }
